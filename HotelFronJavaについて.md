@@ -11,7 +11,7 @@ Javaの特徴に少し踏み込んだ内容です。<br/>
 
 ## Level3 予約者名による予約検索（仮）<br/>
 アルゴリズムを意識する事が大事な内容です。<br/>
-[[Level3詳細]](https://github.com/YoshihisaKubota/HotelFrontJava/wiki/Level3-%E4%BA%88%E7%B4%84%E8%80%85%E5%90%8D%E3%81%AB%E3%82%88%E3%82%8B%E4%BA%88%E7%B4%84%E6%A4%9C%E7%B4%A2%EF%BC%88%E4%BB%AE%EF%BC%89)
+[Level3詳細](https://github.com/YoshihisaKubota/HotelFrontJava/wiki/Level3-%E4%BA%88%E7%B4%84%E8%80%85%E5%90%8D%E3%81%AB%E3%82%88%E3%82%8B%E4%BA%88%E7%B4%84%E6%A4%9C%E7%B4%A2%EF%BC%88%E4%BB%AE%EF%BC%89)
 
 ## Level4 日付指定の追加（仮）
 
